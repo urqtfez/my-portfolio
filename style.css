@@ -82,6 +82,7 @@ body {
   border-radius: 6px;
   overflow: hidden;
   background: var(--bg-light);
+  flex-shrink: 0;
 }
 
 .lang-btn {
@@ -106,6 +107,10 @@ body {
   padding: 6px 14px;
   border-radius: 6px;
   transition: 0.2s;
+  min-width: 128px;
+  text-align: center;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .btn-outline:hover {
@@ -171,6 +176,9 @@ body {
   font-weight: 600;
   font-size: 0.95rem;
   transition: 0.2s;
+  min-width: 175px;
+  text-align: center;
+  white-space: nowrap;
 }
 
 .btn-primary {
