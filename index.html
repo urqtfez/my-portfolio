@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="page_title">ชุติมนต์ อุดมวิทิต | พอร์ตโฟลิโอ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">CHUTIMON U.</a>
+      <nav class="nav-links">
+        <a href="#about" data-i18n="nav_about">เกี่ยวกับ</a>
+        <a href="#projects" data-i18n="nav_projects">ผลงาน</a>
+        <a href="#skills" data-i18n="nav_skills">ทักษะ</a>
+        <a href="#contact" data-i18n="nav_contact">ติดต่อ</a>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="th">TH</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="resume.pdf" target="_blank" class="btn-outline" data-resume-link data-i18n="nav_resume">เรซูเม่ (PDF)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge" data-i18n="hero_badge">ผู้สมัครสหกิจศึกษา</span>
+        <h1 data-i18n="hero_name">ชุติมนต์ อุดมวิทิต</h1>
+        <p class="subtitle">Data Analyst | Software Development | IT Support</p>
+        <p class="hero-desc" data-i18n="hero_desc">
+          นักศึกษาสาขาคณิตศาสตร์วิทยาการคอมพิวเตอร์ มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ (มจพ.) สนใจด้านระบบฐานข้อมูล การวิเคราะห์ข้อมูล การพัฒนาซอฟต์แวร์ และการดูแลระบบไอที
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary" data-i18n="btn_projects">ดูผลงานทั้งหมด</a>
+          <a href="resume.pdf" target="_blank" class="btn-secondary" data-resume-link data-i18n="btn_resume">ดาวน์โหลดเรซูเม่</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="images/profile.jpg" alt="ชุติมนต์ อุดมวิทิต" data-i18n-alt="hero_name" onerror="this.style.display='none'" />
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Education -->
+  <section id="about" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title" data-i18n="about_title">เกี่ยวกับและการศึกษา</h2>
+      <div class="about-grid">
+        <div class="card">
+          <h3 data-i18n="profile_heading">ประวัติโดยย่อ</h3>
+          <p data-i18n="profile_desc">
+            มีความรับผิดชอบ ใส่ใจรายละเอียด และพร้อมเรียนรู้สิ่งใหม่ ๆ มุ่งเน้นการเติบโตในสายงาน Data Analytics, ระบบฐานข้อมูล, พัฒนาซอฟต์แวร์ และ IT Support มีประสบการณ์จากโครงงานด้านฐานข้อมูลเชิงสัมพันธ์ ระบบ POS เดสก์ท็อป ต้นแบบเว็บใน Figma และแล็บเครือข่ายลินุกซ์
+          </p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="edu_heading">การศึกษา</h3>
+          <div class="edu-header">
+            <strong data-i18n="edu_school">มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ (KMUTNB)</strong>
+            <span data-i18n="edu_period">2024 – ปัจจุบัน</span>
+          </div>
+          <p class="edu-degree" data-i18n="edu_degree">วิทยาศาสตรบัณฑิต สาขาคณิตศาสตร์เชิงวิทยาการคอมพิวเตอร์ (MC) | GPA: 3.11</p>
+          <p class="edu-coursework">
+            <strong data-i18n="edu_course_label">รายวิชาที่เกี่ยวข้อง:</strong>
+            <span data-i18n="edu_course_list">ระบบการจัดการฐานข้อมูล, การออกแบบและวิเคราะห์อัลกอริทึม, การสื่อสารข้อมูลและเครือข่าย, การเขียนโปรแกรมเชิงวัตถุ, คณิตศาสตร์ไม่ต่อเนื่องและทฤษฎีกราฟ, ปัญญาประดิษฐ์เชิงคำนวณและวิทยาการข้อมูล</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="projects_title">ผลงานเด่น (Selected Projects)</h2>
+
+      <!-- Filter Buttons -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all" data-i18n="filter_all">ทั้งหมด</button>
+        <button class="filter-btn" data-filter="data" data-i18n="filter_data">ข้อมูล &amp; ฐานข้อมูล</button>
+        <button class="filter-btn" data-filter="uiux" data-i18n="filter_uiux">UI/UX &amp; ระบบ</button>
+        <button class="filter-btn" data-filter="dev" data-i18n="filter_dev">พัฒนาเว็บ &amp; เครือข่าย</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card" data-category="data">
+          <div class="project-thumb carousel" data-carousel>
+            <div class="carousel-track">
+              <img src="images/kbbq-1.jpg" alt="Korean BBQ DB - 1" class="active" onerror="this.alt='Add kbbq-1.jpg'" />
+              <img src="images/kbbq-2.jpg" alt="Korean BBQ DB - 2" onerror="this.alt='Add kbbq-2.jpg'" />
+              <img src="images/kbbq-3.jpg" alt="Korean BBQ DB - 3" onerror="this.alt='Add kbbq-3.jpg'" />
+            </div>
+            <button class="carousel-btn prev" aria-label="Previous image">&#10094;</button>
+            <button class="carousel-btn next" aria-label="Next image">&#10095;</button>
+            <div class="carousel-dots"></div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta" data-i18n="p1_meta">โครงงานด้านฐานข้อมูลและการจัดการข้อมูล</div>
+            <h3 data-i18n="p1_title">ระบบบริหารจัดการข้อมูลร้านบุฟเฟ่ต์ปิ้งย่างเกาหลี</h3>
+            <p data-i18n="p1_desc">
+              ออกแบบและวางโครงสร้างฐานข้อมูลเชิงสัมพันธ์ (Relational Database) แบบ Normalized เพื่อจัดเก็บและบริหารจัดการข้อมูลหลักของร้าน ครอบคลุมการจองโต๊ะ แพ็กเกจบุฟเฟ่ต์และการคิดเงิน สต็อกวัตถุดิบ และบันทึกยอดขายประจำวัน
+            </p>
+            <div class="project-roles-title" data-i18n="roles_label">หน้าที่ / สิ่งที่รับผิดชอบ</div>
+            <ul class="project-roles">
+              <li data-i18n="p1_r1">วิเคราะห์โครงสร้างข้อมูลและออกแบบตารางฐานข้อมูล (Schema / Normalization)</li>
+              <li data-i18n="p1_r2">เขียนคำสั่ง SQL เพื่อดึง กรอง และสรุปข้อมูลจากหลายตาราง</li>
+              <li data-i18n="p1_r3">วางโครงสร้างติดตามสต็อกคงเหลือและรายงานสรุปยอดขายประจำวัน</li>
+            </ul>
+            <div class="tags">
+              <span>SQL</span><span>Database Design</span><span>Data Reporting</span><span>Inventory</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-category="data dev">
+          <div class="project-thumb carousel" data-carousel>
+            <div class="carousel-track">
+              <img src="images/catshop-1.jpg" alt="CatShopDB POS - 1" class="active" onerror="this.alt='Add catshop-1.jpg'" />
+              <img src="images/catshop-2.jpg" alt="CatShopDB POS - 2" onerror="this.alt='Add catshop-2.jpg'" />
+              <img src="images/catshop-3.jpg" alt="CatShopDB POS - 3" onerror="this.alt='Add catshop-3.jpg'" />
+            </div>
+            <button class="carousel-btn prev" aria-label="Previous image">&#10094;</button>
+            <button class="carousel-btn next" aria-label="Next image">&#10095;</button>
+            <div class="carousel-dots"></div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta" data-i18n="p2_meta">โครงงานกลุ่ม (Sec2_Group5)</div>
+            <h3 data-i18n="p2_title">ระบบบริหารจัดการจุดขาย (CatShopDB / POS)</h3>
+            <p data-i18n="p2_desc">
+              พัฒนาแอปพลิเคชันระบบจุดขาย (POS) บนเดสก์ท็อปด้วย C# (Windows Forms) เชื่อมต่อฐานข้อมูล SQL Server ผ่าน EF Core และ LINQ เพื่อบริหารคลังสินค้า รายการขาย และลูกค้า พร้อมออกใบเสร็จ PDF อัตโนมัติด้วย iText7
+            </p>
+            <div class="project-roles-title" data-i18n="roles_label">หน้าที่ / สิ่งที่รับผิดชอบ</div>
+            <ul class="project-roles">
+              <li data-i18n="p2_r1">ร่วมออกแบบและพัฒนาหน้าต่างการทำงานบน C# Windows Forms</li>
+              <li data-i18n="p2_r2">เชื่อมต่อและจัดการข้อมูลสินค้า/รายการขายกับ SQL Server ด้วย EF Core และ LINQ</li>
+              <li data-i18n="p2_r3">พัฒนาระบบดึงข้อมูลมาสร้างใบเสร็จ PDF อัตโนมัติด้วย iText7</li>
+            </ul>
+            <div class="tags">
+              <span>C#</span><span>SQL Server</span><span>EF Core</span><span>iText7</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-category="uiux">
+          <div class="project-thumb carousel" data-carousel>
+            <div class="carousel-track">
+              <img src="images/his-1.jpg" alt="HIS Figma - 1" class="active" onerror="this.alt='Add his-1.jpg'" />
+              <img src="images/his-2.jpg" alt="HIS Figma - 2" onerror="this.alt='Add his-2.jpg'" />
+              <img src="images/his-3.jpg" alt="HIS Figma - 3" onerror="this.alt='Add his-3.jpg'" />
+            </div>
+            <button class="carousel-btn prev" aria-label="Previous image">&#10094;</button>
+            <button class="carousel-btn next" aria-label="Next image">&#10095;</button>
+            <div class="carousel-dots"></div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta" data-i18n="p3_meta">โครงงานรายวิชา (รพ.มหาราชนครราชสีมา)</div>
+            <h3 data-i18n="p3_title">ต้นแบบพอร์ทัลเว็บระบบสารสนเทศโรงพยาบาล (HIS)</h3>
+            <p data-i18n="p3_desc">
+              วิเคราะห์ความต้องการผู้ใช้งานและลำดับการไหลของข้อมูล (Data Workflow) เพื่อออกแบบต้นแบบหน้าจอ UI/UX ใน Figma ครอบคลุมการลงทะเบียนผู้ป่วย สถานีแพทย์/พยาบาล E-ordering การดูภาพ DICOM และการคิดเงิน
+            </p>
+            <div class="project-roles-title" data-i18n="roles_label">หน้าที่ / สิ่งที่รับผิดชอบ</div>
+            <ul class="project-roles">
+              <li data-i18n="p3_r1">วิเคราะห์ความต้องการระบบและโฟลว์การทำงานของแต่ละแผนก</li>
+              <li data-i18n="p3_r2">ออกแบบหน้าจอ UI/UX และคอมโพเนนต์แบบ Auto-layout ใน Figma</li>
+              <li data-i18n="p3_r3">เชื่อมโยงขั้นตอนการบันทึกและตรวจสอบข้อมูลตั้งแต่ลงทะเบียนจนชำระเงิน</li>
+            </ul>
+            <div class="tags">
+              <span>Figma</span><span>UI/UX</span><span>System Analysis</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 (Static single image, no arrows) -->
+        <article class="project-card" data-category="dev">
+          <div class="project-thumb static-thumb">
+            <img src="images/network-1.jpg" alt="Network Lab" onerror="this.alt='Add network-1.jpg'" />
+          </div>
+          <div class="project-body">
+            <div class="project-meta" data-i18n="p4_meta">วิชา Data Communications &amp; Networking</div>
+            <h3 data-i18n="p4_title">แล็บเว็บเซิร์ฟเวอร์ลินุกซ์และการวิเคราะห์แพ็กเก็ต</h3>
+            <p data-i18n="p4_desc">
+              จำลองสภาพแวดล้อมเว็บเซิร์ฟเวอร์โดยติดตั้ง Nginx บน Ubuntu Server ภายใน VMware Workstation Pro และใช้ Wireshark ดักจับวิเคราะห์แพ็กเก็ตเครือข่ายจริงเพื่อตรวจสอบการเชื่อมต่อ
+            </p>
+            <div class="project-roles-title" data-i18n="roles_label">หน้าที่ / สิ่งที่รับผิดชอบ</div>
+            <ul class="project-roles">
+              <li data-i18n="p4_r1">ติดตั้งเครื่องเสมือน (VM) และตั้งค่า Nginx บน Ubuntu Server</li>
+              <li data-i18n="p4_r2">ดักจับทราฟฟิกเครือข่ายด้วย Wireshark เพื่อตรวจสอบโปรโตคอล</li>
+              <li data-i18n="p4_r3">วิเคราะห์ล็อกแพ็กเก็ตเพื่อทำความเข้าใจรูปแบบการสื่อสารและปัญหาเครือข่าย</li>
+            </ul>
+            <div class="tags">
+              <span>Ubuntu</span><span>Nginx</span><span>Wireshark</span><span>VMware</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card" data-category="dev">
+          <div class="project-thumb carousel" data-carousel>
+            <div class="carousel-track">
+              <img src="images/memory-1.jpg" alt="Memory Game - 1" class="active" onerror="this.alt='Add memory-1.jpg'" />
+              <img src="images/memory-2.jpg" alt="Memory Game - 2" onerror="this.alt='Add memory-2.jpg'" />
+              <img src="images/memory-3.jpg" alt="Memory Game - 3" onerror="this.alt='Add memory-3.jpg'" />
+            </div>
+            <button class="carousel-btn prev" aria-label="Previous image">&#10094;</button>
+            <button class="carousel-btn next" aria-label="Next image">&#10095;</button>
+            <div class="carousel-dots"></div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta" data-i18n="p5_meta">โครงงานเดี่ยว / ผลงานส่วนตัว</div>
+            <h3 data-i18n="p5_title">เกมจับคู่ความจำบนเว็บ (Memory Matching Game)</h3>
+            <p data-i18n="p5_desc">
+              พัฒนาเกมจับคู่ความจำที่เล่นผ่านเว็บเบราว์เซอร์ได้โดยตรง ออกแบบให้รองรับหน้าจอหลากหลายขนาด (Responsive Layout) พร้อมแอนิเมชัน CSS และเผยแพร่บน GitHub Pages
+            </p>
+            <div class="project-roles-title" data-i18n="roles_label">หน้าที่ / สิ่งที่รับผิดชอบ</div>
+            <ul class="project-roles">
+              <li data-i18n="p5_r1">ออกแบบหน้าตาและโครงสร้างเว็บด้วย HTML และ CSS</li>
+              <li data-i18n="p5_r2">สร้างแอนิเมชันการพลิกการ์ดและการแสดงผลโต้ตอบกับผู้เล่น</li>
+              <li data-i18n="p5_r3">อัปโหลดและเผยแพร่เว็บไซต์ผ่าน GitHub Pages</li>
+            </ul>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>GitHub Pages</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills -->
+  <section id="skills" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title" data-i18n="skills_title">ทักษะทางเทคนิค (Technical Skills)</h2>
+      <div class="skills-grid">
+        <div class="card">
+          <h3 data-i18n="skill_cat1_title">ข้อมูลและ AI</h3>
+          <p data-i18n="skill_cat1_desc">Python (Pandas, NumPy, Matplotlib), SQL, Microsoft Excel, การวิเคราะห์ข้อมูล, Data Visualization, คณิตศาสตร์เบื้องต้นสำหรับ AI</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="skill_cat2_title">พัฒนาเว็บและแอปพลิเคชัน</h3>
+          <p>C# (.NET, Windows Forms, EF Core, LINQ, iText7), Java (Swing, Gson, HttpClient), HTML/CSS, Git/GitHub, Figma</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="skill_cat3_title">ฐานข้อมูลและเครื่องมือ</h3>
+          <p>SQL Server (SSMS), Microsoft Access, Postman, ngrok, VMware Workstation Pro, VirtualBox, Wireshark, Canva</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Footer -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <h2 data-i18n="contact_title">ติดต่อ</h2>
+      <p class="footer-sub" data-i18n="contact_sub">เปิดรับโอกาสสหกิจศึกษาและฝึกงานในพื้นที่กรุงเทพมหานครและนนทบุรี</p>
+      <div class="contact-links">
+        <a href="mailto:chutimonudomvitid@gmail.com">chutimonudomvitid@gmail.com</a>
+        <span>|</span>
+        <a href="tel:+66945205313">+66 94 520 5313</a>
+        <span>|</span>
+        <a href="https://github.com/chutimon-resume" target="_blank">GitHub</a>
+      </div>
+      <p class="copyright">&copy; 2026 Chutimon Udomvitid. Built with HTML, CSS &amp; JS on GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
